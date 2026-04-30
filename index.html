@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Selectors — House Layout</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>CSS Selectors — House Layout</h1>
+
+  <!-- House Container -->
+  <div id="house">
+
+    <!-- Room 1: Living Room -->
+    <div id="living-room" class="room">
+      <h2>Living Room</h2>
+      <p>A bright and cozy space to relax and unwind.</p>
+    </div>
+
+    <!-- Room 2: Kitchen — adjacent sibling of Living Room -->
+    <div id="kitchen" class="room">
+      <h2>Kitchen</h2>
+      <p>Where delicious meals are prepared every day.</p>
+    </div>
+
+    <!-- Room 3: Bedroom — general sibling after Kitchen, has class "bedroom" -->
+    <div id="bedroom" class="room bedroom">
+      <h2>Bedroom</h2>
+      <p>A peaceful retreat for rest and sweet dreams.</p>
+    </div>
+
+  </div>
+
+  <!-- Selector Reference Table -->
+  <div id="legend">
+    <h2>Selectors Used in This Assignment</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Selector</th>
+          <th>Targets</th>
+          <th>Effect</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><code>h2</code></td>
+          <td>All room headings</td>
+          <td>Text color → blue</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><code>.bedroom</code></td>
+          <td>Bedroom div</td>
+          <td>Background → light blue</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><code>#kitchen</code></td>
+          <td>Kitchen div</td>
+          <td>Text color → orange</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><code>#house > .room</code></td>
+          <td>Direct children of #house</td>
+          <td>Background → light gray</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td><code>#living-room + .room</code></td>
+          <td>Room immediately after Living Room</td>
+          <td>Background → light green</td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td><code>#kitchen ~ .room</code></td>
+          <td>All rooms after Kitchen</td>
+          <td>Background → light pink</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>
